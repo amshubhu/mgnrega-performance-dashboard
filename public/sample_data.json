@@ -1,0 +1,45 @@
+{
+  "state": "Uttar Pradesh",
+  "last_updated": "2025-10-01T00:00:00Z",
+  "districts": [
+    {
+      "code": "UP-001",
+      "name_hi": "लखनऊ",
+      "name_en": "Lucknow",
+      "lat": 26.85,
+      "lon": 80.91,
+      "monthly": [
+        {"year":2025,"month":6,"jobs":12000,"wages":54000000,"workdays":30000},
+        {"year":2025,"month":7,"jobs":13000,"wages":58500000,"workdays":32500},
+        {"year":2025,"month":8,"jobs":12500,"wages":56250000,"workdays":31000},
+        {"year":2025,"month":9,"jobs":14000,"wages":63000000,"workdays":35000}
+      ]
+    },
+    {
+      "code": "UP-002",
+      "name_hi": "प्रयागराज",
+      "name_en": "Prayagraj",
+      "lat": 25.43,
+      "lon": 81.85,
+      "monthly": [
+        {"year":2025,"month":6,"jobs":8000,"wages":24000000,"workdays":20000},
+        {"year":2025,"month":7,"jobs":9000,"wages":27000000,"workdays":22500},
+        {"year":2025,"month":8,"jobs":8500,"wages":25500000,"workdays":21250},
+        {"year":2025,"month":9,"jobs":9200,"wages":27600000,"workdays":23000}
+      ]
+    },
+    {
+      "code": "UP-003",
+      "name_hi": "वाराणसी",
+      "name_en": "Varanasi",
+      "lat": 25.32,
+      "lon": 82.97,
+      "monthly": [
+        {"year":2025,"month":6,"jobs":7000,"wages":21000000,"workdays":17500},
+        {"year":2025,"month":7,"jobs":7200,"wages":21600000,"workdays":18000},
+        {"year":2025,"month":8,"jobs":7100,"wages":21300000,"workdays":17750},
+        {"year":2025,"month":9,"jobs":7500,"wages":22500000,"workdays":18750}
+      ]
+    }
+  ]
+}

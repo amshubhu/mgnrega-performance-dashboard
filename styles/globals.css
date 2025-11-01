@@ -1,0 +1,101 @@
+:root{
+  --bg:#f7f7f8;
+  --card:#ffffff;
+  --accent:#0b6efd;
+  --good:#198754;
+  --bad:#dc3545;
+}
+
+html,body,#__next{height:100%;}
+body{
+  margin:0;
+  font-family: "Noto Sans", Arial, sans-serif;
+  background:var(--bg);
+  color:#111;
+}
+
+.container{
+  max-width:900px;
+  margin:18px auto;
+  padding:16px;
+}
+
+.header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  margin-bottom:14px;
+}
+
+.app-title{
+  font-size:20px;
+  font-weight:700;
+}
+
+.lang-btn{
+  padding:8px 12px;
+  border-radius:8px;
+  background:var(--card);
+  border:1px solid #e5e5e5;
+  cursor:pointer;
+}
+
+.card{
+  background:var(--card);
+  border-radius:12px;
+  padding:16px;
+  box-shadow:0 4px 10px rgba(10,10,10,0.04);
+  margin-bottom:12px;
+}
+
+.big-tiles{
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+}
+
+.tile{
+  flex:1 1 30%;
+  min-width:180px;
+  padding:14px;
+  border-radius:10px;
+  background:#fff;
+  text-align:center;
+  border:1px solid #eee;
+}
+
+.tile .num{font-size:20px; font-weight:800;}
+.tile .label{font-size:14px; margin-top:6px;}
+
+.controls{display:flex; gap:8px; margin-bottom:12px; align-items:center;}
+
+.search-input{
+  padding:12px;
+  border-radius:10px;
+  border:1px solid #ddd;
+  flex:1;
+}
+
+.button{
+  padding:12px 14px;
+  border-radius:10px;
+  background:var(--accent);
+  color:#fff;
+  border:none;
+  cursor:pointer;
+}
+
+.small{
+  padding:8px 10px; font-size:14px;
+}
+
+.list-districts{display:flex; gap:8px; flex-wrap:wrap;}
+
+.district-btn{
+  padding:10px 12px; border-radius:10px;
+  background:#fff; border:1px solid #eee; cursor:pointer;
+}
+
+.note{font-size:13px; color:#666; margin-top:8px;}
+.footer{font-size:13px; color:#666; text-align:center; margin-top:18px;}
